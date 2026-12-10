@@ -12,6 +12,14 @@ body {
     padding: 40px 20px;
 }
 
+/* EN / FR switch */
+.lang-switch {
+    max-width: 1000px;
+    margin: -20px auto 10px;
+    text-align: right;
+    font-size: 14px;
+}
+
 .row {
     max-width: 1000px;
     margin: 0 auto;
